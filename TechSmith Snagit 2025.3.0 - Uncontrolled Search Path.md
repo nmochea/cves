@@ -39,7 +39,7 @@ Here’s the corrected version in **simple words** and **past tense**:
 
 ### Proof of Concept
 A proof-of-concept video **was attached**, along with the DLL files **used for the proof of concept**.
-<img width="1730" height="921" alt="image" src="https://github.com/user-attachments/assets/6e09a303-7761-4266-9d1e-46ae4b33efab" />
+<img width="1024" height="576" alt="image" src="https://github.com/user-attachments/assets/6e09a303-7761-4266-9d1e-46ae4b33efab" />
 
 ### Impact
 This vulnerability could have lead to:
@@ -47,4 +47,11 @@ This vulnerability could have lead to:
 * **Privilege escalation**: If Snagit **was run** with elevated rights, the malicious DLL **was executed** with the same privileges, potentially reaching SYSTEM level.
 * **Persistence**: Attackers **could have maintained** access by keeping the malicious DLL in a user-writable directory listed in `PATH`.
 * **System compromise**: The attacker **could have created** administrative users, launched command shells, or **established** a reverse shell on the affected system.
+
+### Advisory
+https://web.archive.org/web/20250906064837/https://support.techsmith.com/hc/en-us/articles/115006435067-Snagit-Windows-Version-History
+
+<img width="729" height="402" alt="image" src="https://github.com/user-attachments/assets/91044f87-e790-463d-8d88-4fb479a1d716" />
+
+<img width="855" height="99" alt="image" src="https://github.com/user-attachments/assets/e406d858-6cd2-471c-9543-64b265f298e7" />
 
